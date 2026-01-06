@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9918793652410780" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <h1><i class="fas fa-seedling"></i> Bloom</h1>
+        <span class="menu" onclick="toggleMenu()"><i class="fas fa-bars"></i></span>
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="sport.html">Sport</a></li>
+                <li><a href="bienetre.html">Bien-être</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="hero hero-contact">
+    <div class="hero-overlay"></div>
+    <div class="content">
+        <h2>Restons Connectés</h2>
+        <p>Nous sommes là pour vous accompagner dans votre parcours bien-être.</p>
+    </div>
+</div>
+
+<section class="section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Parlons de votre bien-être</h3>
+            <p>Vous avez une question, une suggestion ou simplement envie d'échanger ? Notre équipe est là pour vous écouter et vous accompagner.</p>
+            
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="method-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:contact@bloom-wellbeing.fr">contact@bloom-wellbeing.fr</a></p>
+                    </div>
+                </div>
+                <div class="contact-method">
+                    <div class="method-icon"><i class="fas fa-phone"></i></div>
+                    <div class="method-details">
+                        <h4>Téléphone</h4>
+                        <p><a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+                        <span class="availability">Lun-Ven, 9h-18h</span>
+                    </div>
+                </div>
+                <div class="contact-method">
+                    <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="method-details">
+                        <h4>Adresse</h4>
+                        <p>15 Rue du Bien-Être<br>75001 Paris, France</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links-large">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+            <h3>Envoyez-nous un message</h3>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Nom complet *</label>
+                    <input type="text" id="name" name="name" required placeholder="Votre nom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone"><i class="fas fa-phone"></i> Téléphone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject"><i class="fas fa-tag"></i> Sujet *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option value="info">Demande d'information</option>
+                        <option value="nutrition">Question nutrition</option>
+                        <option value="sport">Question sport</option>
+                        <option value="wellness">Question bien-être</option>
+                        <option value="partnership">Partenariat</option>
+                        <option value="other">Autre</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment"></i> Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Parlez-nous de votre projet ou de votre question..."></textarea>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="newsletter" checked>
+                        <span>Je souhaite recevoir la newsletter Bloom avec des conseils exclusifs</span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-button">
+                    <i class="fas fa-paper-plane"></i> Envoyer le message
+                </button>
+                
+                <div class="form-note">
+                    <i class="fas fa-lock"></i> Vos données sont protégées et ne seront jamais partagées.
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="section section-light">
+    <h3 class="section-title">FAQ - Questions Fréquentes</h3>
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <h4>Comment puis-je commencer mon parcours avec Bloom ?</h4>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Commencez par explorer nos différentes sections (Nutrition, Sport, Bien-être) pour découvrir nos contenus. Vous pouvez ensuite nous contacter pour un accompagnement personnalisé adapté à vos objectifs.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <h4>Les programmes sont-ils adaptés aux débutants ?</h4>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Absolument ! Tous nos programmes sont conçus pour s'adapter à tous les niveaux. Nous proposons des variantes débutant, intermédiaire et avancé pour chaque exercice et recette.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <h4>Proposez-vous un suivi personnalisé ?</h4>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Oui ! Contactez-nous pour discuter de vos besoins spécifiques. Nous proposons des programmes sur mesure en nutrition, sport et bien-être mental adaptés à votre situation et vos objectifs.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <h4>Combien de temps faut-il pour voir des résultats ?</h4>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Les premiers changements se ressentent souvent dès 2-3 semaines (plus d'énergie, meilleur sommeil). Les résultats physiques visibles apparaissent généralement après 6-8 semaines de pratique régulière.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <h4>Puis-je annuler ou modifier mon abonnement ?</h4>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Vous pouvez modifier ou annuler votre abonnement à tout moment depuis votre espace personnel, sans frais ni justification. Votre bien-être, vos conditions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-dark">
+    <div class="cta-content">
+        <h3>Prêt à transformer votre vie ?</h3>
+        <p>Rejoignez la communauté Bloom dès aujourd'hui et commencez votre voyage vers une vie plus saine et équilibrée.</p>
+        <div class="cta-buttons">
+            <a href="index.html" class="cta-button-large">Découvrir nos programmes</a>
+            <a href="#contactForm" class="cta-button-outline">Nous contacter</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer">
+        <div class="footer-column">
+            <h4><i class="fas fa-seedling"></i> Bloom</h4>
+            <p>Votre guide bien-être pour une vie plus saine et équilibrée.</p>
+
+        </div>
+        <div class="footer-column">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="sport.html">Sport</a></li>
+                <li><a href="bienetre.html">Bien-être</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Ressources</h4>
+            <ul>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Recettes</a></li>
+                <li><a href="#">Programmes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Newsletter</h4>
+            <p>Recevez nos meilleurs conseils chaque semaine</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Votre email" required>
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Bloom. Tous droits réservés.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
